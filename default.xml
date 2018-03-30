@@ -9,4 +9,14 @@
 
   <project path="dependencies/compiler" name="hcdaniel/wmelite_libcompiler.git" />
 
+  <project path="dependencies/FreeImage3154" name="hcdaniel/wmelite_libfreeimage.git" />
+
+  <project path="dependencies/freetype-2.6" name="hcdaniel/wmelite_libfreetype.git" />
+
+  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" />
+  
+  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" />
+  
+  <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" />
+  
 </manifest>
