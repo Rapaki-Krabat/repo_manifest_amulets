@@ -3,11 +3,10 @@
   <remote name="origin" fetch="https://bitbucket.org/" />
   <default revision="master" remote="origin" />
 
-  <project path="dependencies/libecho"
-           name="hcdaniel/wmelite_libecho.git" />
+  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" />
 
-  <project path="dependencies/libeffects-android"
-           name="hcdaniel/wmelite_libeffects.git" />
+  <project path="dependencies/libeffects-android" name="hcdaniel/wmelite_libeffects.git" />
 
+  <project path="dependencies/compiler" name="hcdaniel/wmelite_libcompiler.git" />
 
 </manifest>
