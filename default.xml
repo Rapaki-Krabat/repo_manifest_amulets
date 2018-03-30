@@ -19,4 +19,6 @@
   
   <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" />
   
+  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" />
+  
 </manifest>
