@@ -1,2 +1,4 @@
 master:
 	default.xml --> touch release 2018 development branch
+    legacy_windows.xml --> older windows project arrangement
+    
