@@ -6,7 +6,7 @@
   <project path="dependencies/libecho"
            name="hcdaniel/wmelite_libecho.git" />
 
-  <project path="dependencies/libeffects"
+  <project path="dependencies/libeffects-android"
            name="hcdaniel/wmelite_libeffects.git" />
 
 
