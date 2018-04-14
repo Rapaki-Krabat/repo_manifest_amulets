@@ -1,4 +1,4 @@
 master:
-	default.xml --> touch release 2018 development branch
-    legacy_windows.xml --> older windows project arrangement
-    
+	default.xml                --> touch release 2018 development branch
+    legacy_windows.xml         --> older windows project arrangement
+    r_2018_android_ios.xml     --> release branch for initial android/ios release
