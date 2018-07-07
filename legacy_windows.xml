@@ -21,4 +21,6 @@
   
   <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="master" />
   
+  <project path="wmelite-rapaki-edition/vs2015_uwp_git" name="ssh://rapaki.de:/home/gitrepos/vs2015_uwp.git" revision="master" />
+  
 </manifest>
