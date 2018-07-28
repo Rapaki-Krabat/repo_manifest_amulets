@@ -20,7 +20,7 @@
   
   <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" revision="master" />
   
-  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="master" />
+  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="devel_winrt" />
   
   <project path="wmelite-rapaki-edition/vs2017_uwp" name="home/gitrepos/vs2015_uwp.git" remote="rapaki" revision="vs2017" />
   
