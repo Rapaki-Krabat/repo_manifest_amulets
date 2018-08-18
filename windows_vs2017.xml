@@ -12,7 +12,7 @@
 
   <project path="dependencies/FreeImage3154" name="hcdaniel/wmelite_libfreeimage.git" revision="master" />
 
-  <project path="dependencies/freetype-2.6" name="hcdaniel/wmelite_libfreetype.git" revision="master" />
+  <project path="dependencies/freetype-2.6" name="hcdaniel/wmelite_libfreetype.git" revision="no_tt_bytecode_interpreter" />
 
   <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="master" />
   
