@@ -22,7 +22,7 @@
   
   <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="master" />
   
-  <project path="dependencies/SDL_merged/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="master" />
+  <project path="dependencies/SDL_merged/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="devel_android" />
   
   <!-- <project path="wmelite-rapaki-edition/vs2017_uwp" name="home/gitrepos/vs2015_uwp.git" remote="rapaki" revision="vs2017" /> -->
   
