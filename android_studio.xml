@@ -24,6 +24,6 @@
   
   <project path="dependencies/SDL_merged/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="devel_android" />
   
-  <!-- <project path="wmelite-rapaki-edition/vs2017_uwp" name="home/gitrepos/vs2015_uwp.git" remote="rapaki" revision="vs2017" /> -->
+  <project path="dependencies/SDL_merged/android-project/app/src/" name="home/gitrepos/android.git" remote="rapaki" revision="krabat_ski" />
   
 </manifest>
