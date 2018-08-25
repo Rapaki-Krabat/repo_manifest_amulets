@@ -14,13 +14,15 @@
 
   <project path="dependencies/freetype-2.6" name="hcdaniel/wmelite_libfreetype.git" revision="no_tt_bytecode_interpreter" />
 
-  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="master" />
-  
   <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="master" />
   
   <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" revision="master" />
   
   <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="r_2018_android_ios" />
+  
+  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="master" />
+  
+  <project path="dependencies/SDL_merged/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="master" />
   
   <!-- <project path="wmelite-rapaki-edition/vs2017_uwp" name="home/gitrepos/vs2015_uwp.git" remote="rapaki" revision="vs2017" /> -->
   
