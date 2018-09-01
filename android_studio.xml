@@ -10,9 +10,9 @@
   
   <project path="Krabat_app_ski" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="master" />
   
-  <project path="Krabat_app_ski/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="master" />
+  <project path="Krabat_app_ski/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="krabat_ski" />
 
-  <project path="Krabat_app_ski/android-project/libraries/expansion" name="hcdaniel/play-apk-expansion.git" revision="master" />
+  <project path="Krabat_app_ski/android-project/libraries/expansion" name="hcdaniel/play-apk-expansion.git" revision="krabat_ski" />
 
   <project path="Krabat_app_ski/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="devel_android" />
 
