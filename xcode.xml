@@ -8,7 +8,7 @@
 
   <!-- <project path="dependencies/zlib" name="hcdaniel/wmelite_zlib.git" revision="master" /> -->
   
-  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="master" />
+  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="devel_ios" />
 
   <project path="dependencies/libeffects" name="hcdaniel/wmelite_libeffects.git" revision="master" />
 
