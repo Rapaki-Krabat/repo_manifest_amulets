@@ -10,15 +10,15 @@
   
   <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="devel_ios" />
 
-  <project path="dependencies/libeffects" name="hcdaniel/wmelite_libeffects.git" revision="master" />
+  <project path="dependencies/libeffects" name="hcdaniel/wmelite_libeffects.git" revision="devel_ios" />
 
-  <project path="dependencies/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="master" />
+  <project path="dependencies/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_ios" />
 
   <project path="dependencies/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="master" />
 
-  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="master" />
+  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="devel_ios" />
   
-  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="master" />
+  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_ios" />
   
   <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="master" />
   
