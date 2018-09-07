@@ -14,7 +14,7 @@
 
   <project path="dependencies/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_ios" />
 
-  <project path="dependencies/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="master" />
+  <project path="dependencies/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_ios" />
 
   <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="devel_ios" />
   
