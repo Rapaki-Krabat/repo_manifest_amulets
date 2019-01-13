@@ -18,7 +18,7 @@
   
   <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="master" />
   
-  <project path="wmelite-rapaki-edition/xcode-ios-rapaki-game-ski" name="home/gitrepos/ios.git" remote="rapaki" revision="amulets" />
+  <project path="wmelite-rapaki-edition/xcode-ios-amulets" name="home/gitrepos/ios.git" remote="rapaki" revision="amulets" />
   
   
 </manifest>
