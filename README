@@ -1,0 +1,9 @@
+development:
+
+    android_studio.xml         --> android development (amulets)
+
+    windows_vs2017_1607.xml    --> windows development (amulets)
+
+    xcode.xml                  --> ios development (amulets)
+
+
