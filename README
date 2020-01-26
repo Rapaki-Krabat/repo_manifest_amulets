@@ -6,4 +6,4 @@ development:
 
     xcode.xml                  --> ios development (amulets)
 
-
+    emscripten.xml			   --> emscripten development (amulets)
