@@ -8,9 +8,9 @@
   
   <project path="Five_magical_amulets" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="amulets" />
   
-  <project path="Five_magical_amulets/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="refs/tags/amulets_2020_rc1" />
+  <project path="Five_magical_amulets/android-project/libraries/expansion" name="hcdaniel/play-apk-expansion.git" revision="refs/tags/amulets_2020_rc1" />
 
-  <project path="Five_magical_amulets/android-project/libraries/expansion" name="hcdaniel/play-apk-expansion.git" revision="refs/tags/r2018_03_02" />
+  <project path="Five_magical_amulets/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="refs/tags/r2018_03_02" />
 
   <project path="Five_magical_amulets/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="refs/tags/amulets_2020_rc1" />
 
