@@ -28,6 +28,6 @@
   
   <project path="Five_magical_amulets/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="amulets" />
   
-  <project path="Five_magical_amulets/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="krabat_ski_2020_patch1" />
+  <project path="Five_magical_amulets/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="amulets" />
   
 </manifest>
