@@ -16,7 +16,7 @@
   
   <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_ios" />
   
-  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="devel_ios" />
+  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="amulets" />
   
   <project path="wmelite-rapaki-edition/xcode-ios-amulets" name="home/gitrepos/ios.git" remote="rapaki" revision="amulets" />
   
