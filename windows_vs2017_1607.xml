@@ -20,7 +20,7 @@
   
   <project path="dependencies/zlib-1.2.8" name="hcdaniel/wmelite_zlib.git" revision="master" />
 
-  <project path="manifests" name="hcdaniel/repo_manifest_amulets.git" revision="development" />
+  <project path="manifests" name="hcdaniel/repo_manifest_amulets.git" revision="2021_release_autumn" />
   
   <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="amulets" />
   
