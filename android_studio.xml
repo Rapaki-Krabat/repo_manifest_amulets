@@ -4,30 +4,30 @@
   <remote name="rapaki" fetch="ssh://rapaki.de/" />
   <default revision="master" remote="origin" />
 
-  <project path="manifests" name="hcdaniel/repo_manifest_amulets.git" revision="development" />
+  <project path="manifests" name="hcdaniel/repo_manifest_amulets.git" revision="2021_release_autumn" />
   
-  <project path="Five_magical_amulets" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="amulets" />
+  <project path="Five_magical_amulets" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="amulets_2021_release_autumn" />
   
-  <project path="Five_magical_amulets/android-project/libraries/expansion" name="hcdaniel/play-apk-expansion.git" revision="refs/tags/amulets_2020_rc1" />
+  <project path="Five_magical_amulets/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="2021_patch1_android_techupdates" />
 
-  <project path="Five_magical_amulets/android-project/libraries/licensing" name="hcdaniel/play-licensing.git" revision="refs/tags/r2018_03_02" />
+  <project path="Five_magical_amulets/android-project/libraries/expansion" name="hcdaniel/play-apk-expansion.git" revision="2021_patch1_android_techupdates" />
 
-  <project path="Five_magical_amulets/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="refs/tags/amulets_2020_rc1" />
+  <project path="Five_magical_amulets/android-project/app/jni/SDL2" name="hcdaniel/wmelite_libsdl.git" revision="2021_patch1_android_techupdates" />
 
-  <project path="Five_magical_amulets/android-project/app/jni/libecho" name="hcdaniel/wmelite_libecho.git" revision="refs/tags/amulets_2020_rc1" />
+  <project path="Five_magical_amulets/android-project/app/jni/libecho" name="hcdaniel/wmelite_libecho.git" revision="2021_patch1_android_techupdates" />
 
-  <project path="Five_magical_amulets/android-project/app/jni/libeffectsprivate" name="hcdaniel/wmelite_libeffects.git" revision="refs/tags/amulets_2020_rc1" />
+  <project path="Five_magical_amulets/android-project/app/jni/libeffectsprivate" name="hcdaniel/wmelite_libeffects.git" revision="2021_patch1_android_techupdates" />
 
-  <project path="Five_magical_amulets/android-project/app/jni/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="refs/tags/amulets_2020_rc1" />
+  <project path="Five_magical_amulets/android-project/app/jni/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="2021_patch1_android_techupdates" />
 
-  <project path="Five_magical_amulets/android-project/app/jni/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="refs/tags/amulets_2020_rc1" />
+  <project path="Five_magical_amulets/android-project/app/jni/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="2021_patch1_android_techupdates" />
 
-  <project path="Five_magical_amulets/android-project/app/jni/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="refs/tags/r2018_03_02" />
+  <project path="Five_magical_amulets/android-project/app/jni/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="2021_patch1_android_techupdates" />
   
-  <project path="Five_magical_amulets/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="amulets" />
+  <project path="Five_magical_amulets/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="2021_patch1_android_techupdates" />
   
-  <project path="Five_magical_amulets/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="amulets" />
+  <project path="Five_magical_amulets/android-project/app/src/main/" name="home/gitrepos/android.git" remote="rapaki" revision="amulets_2021_release_autumn" />
   
-  <project path="Five_magical_amulets/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="amulets" />
+  <project path="Five_magical_amulets/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="amulets_2021_release_autumn" />
   
 </manifest>
