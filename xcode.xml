@@ -6,17 +6,17 @@
 
   <project path="manifests" name="hcdaniel/repo_manifest_amulets.git" revision="2021_release_autumn" />
 
-  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="devel_ios" />
+  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="2021_release_amulets" />
 
-  <project path="dependencies/libeffects" name="hcdaniel/wmelite_libeffects.git" revision="devel_ios" />
+  <project path="dependencies/libeffects" name="hcdaniel/wmelite_libeffects.git" revision="2021_release_amulets" />
 
-  <project path="dependencies/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="devel_ios" />
+  <project path="dependencies/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="2021_release_amulets" />
 
-  <project path="dependencies/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="devel_ios" />
+  <project path="dependencies/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="2021_release_amulets" />
 
-  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="devel_ios" />
+  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="2021_release_amulets" />
   
-  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="devel_ios" />
+  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="2021_release_amulets" />
   
   <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="amulets" />
   
