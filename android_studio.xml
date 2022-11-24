@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="origin" fetch="https://bitbucket.org/" />
-  <remote name="rapaki" fetch="git@bitbucket.org:wintermuteapps/" />
+  <remote name="rapaki" fetch="git@bitbucket.org" />
   <default revision="master" remote="origin" />
 
-  <project path="manifests" name="repo_manifest_amulets.git" remote="rapaki" revision="2022_maintenance" />
+  <project path="manifests" name="wintermuteapps/repo_manifest_amulets.git" remote="rapaki" revision="2022_maintenance" />
   
   <project path="Five_magical_amulets" name="hcdaniel/wmelite_libsdl_buildfiles.git" revision="amulets_2021_release_autumn" />
   
@@ -26,7 +26,7 @@
   
   <project path="Five_magical_amulets/android-project/app/jni/wmelite_rapaki" name="hcdaniel/wmelite_rapaki.git" revision="2021_patch1_android_techupdates" />
   
-  <project path="Five_magical_amulets/android-project/app/src/main/" name="amulets_android_private.git" remote="rapaki" revision="amulets_2022_maintenance" />
+  <project path="Five_magical_amulets/android-project/app/src/main/" name="wintermuteapps/amulets_android_private.git" remote="rapaki" revision="amulets_2022_maintenance" />
   
   <project path="Five_magical_amulets/android-project/app/src/main/java/org" name="hcdaniel/wmelite_rapaki_android.git"  revision="amulets_2021_release_autumn" />
   
