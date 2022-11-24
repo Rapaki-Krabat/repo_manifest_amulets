@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="public"  fetch="bitbucket.org:hcdaniel/" />
-  <remote name="private" fetch="bitbucket.org:wintermuteapps/">
+  <remote name="private" fetch="bitbucket.org:wintermuteapps/" />
   <default revision="master" remote="public" />
 
   <project path="manifests"                                                      name="repo_manifest_amulets.git"     revision="2022_maintenance"                    remote="private" />
