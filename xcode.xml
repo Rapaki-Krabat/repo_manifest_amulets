@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="origin" fetch="https://bitbucket.org/" />
-  <remote name="rapaki" fetch="ssh://rapaki.de/" />
-  <default revision="master" remote="origin" />
+  <remote name="public"  fetch="bitbucket.org:hcdaniel/"       sync-j="1" />
+  <remote name="private" fetch="bitbucket.org:wintermuteapps/" sync-j="1" />
+  <default revision="master" remote="public" />
 
-  <project path="manifests" name="hcdaniel/repo_manifest_amulets.git" revision="2021_release_autumn" />
+  <project path="manifests"                                name="repo_manifest_amulets.git" revision="2022_maintenance"       remote="private"/>
 
-  <project path="dependencies/libecho" name="hcdaniel/wmelite_libecho.git" revision="2021_release_amulets" />
+  <project path="dependencies/libecho"                     name="wmelite_libecho.git"       revision="2021_release_amulets" />
 
-  <project path="dependencies/libeffects" name="hcdaniel/wmelite_libeffects.git" revision="2021_release_amulets" />
+  <project path="dependencies/libeffects"                  name="wmelite_libeffects.git"    revision="2021_release_amulets" />
 
-  <project path="dependencies/libfreeimage" name="hcdaniel/wmelite_libfreeimage.git" revision="2021_release_amulets" />
+  <project path="dependencies/libfreeimage"                name="wmelite_libfreeimage.git"  revision="2021_release_amulets" />
 
-  <project path="dependencies/libfreetype" name="hcdaniel/wmelite_libfreetype.git" revision="2021_release_amulets" />
+  <project path="dependencies/libfreetype"                 name="wmelite_libfreetype.git"   revision="2021_release_amulets" />
 
-  <project path="dependencies/SDL_merged" name="hcdaniel/wmelite_libsdl.git" revision="2021_release_amulets" />
+  <project path="dependencies/SDL_merged"                  name="wmelite_libsdl.git"        revision="2021_release_amulets" />
   
-  <project path="dependencies/SDL_mixer" name="hcdaniel/wmelite_libsdl_mixer.git" revision="2021_release_amulets" />
+  <project path="dependencies/SDL_mixer"                   name="wmelite_libsdl_mixer.git"  revision="2021_release_amulets" />
   
-  <project path="wmelite-rapaki-edition" name="hcdaniel/wmelite_rapaki.git" revision="amulets" />
+  <project path="wmelite-rapaki-edition"                   name="wmelite_rapaki.git"        revision="amulets" />
   
-  <project path="wmelite-rapaki-edition/xcode-ios-amulets" name="home/gitrepos/ios.git" remote="rapaki" revision="amulets" />
+  <project path="wmelite-rapaki-edition/xcode-ios-amulets" name="amulets_ios_private.git"   revision="amulets"                remote="private"  />
   
   
 </manifest>
