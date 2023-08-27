@@ -18,7 +18,7 @@
   
   <project path="dependencies/SDL_mixer"                   name="wmelite_libsdl_mixer.git"  revision="2021_release_amulets" />
   
-  <project path="wmelite-rapaki-edition"                   name="wmelite_rapaki.git"        revision="amulets" />
+  <project path="wmelite-rapaki-edition"                   name="wmelite_rapaki.git"        revision="2023_ios_techupdates" />
   
   <project path="wmelite-rapaki-edition/xcode-ios-amulets" name="amulets_ios_private.git"   revision="amulets"                remote="private"  />
   

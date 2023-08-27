@@ -24,7 +24,7 @@
 
   <project path="Five_magical_amulets/android-project/app/jni/SDL_mixer"         name="wmelite_libsdl_mixer.git"      revision="2021_patch1_android_techupdates" />
   
-  <project path="Five_magical_amulets/android-project/app/jni/wmelite_rapaki"    name="wmelite_rapaki.git"            revision="2021_patch1_android_techupdates" />
+  <project path="Five_magical_amulets/android-project/app/jni/wmelite_rapaki"    name="wmelite_rapaki.git"            revision="2023_android_techupdates" />
   
   <project path="Five_magical_amulets/android-project/app/src/main/"             name="amulets_android_private.git"   revision="amulets_2022_maintenance"            remote="private" />
   
