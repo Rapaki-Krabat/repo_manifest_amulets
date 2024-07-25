@@ -6,11 +6,11 @@
 
   <project path="manifests"                                                      name="repo_manifest_amulets.git"     revision="2024_maintenance"                    remote="private" />
   
-  <project path="Five_magical_amulets"                                           name="wmelite_libsdl_buildfiles.git" revision="amulets_2021_release_autumn" />
+  <project path="Five_magical_amulets"                                           name="wmelite_libsdl_buildfiles.git" revision="amulets_2024" />
   
-  <project path="Five_magical_amulets/android-project/libraries/licensing"       name="play-licensing.git"            revision="2021_patch1_android_techupdates" />
+  <project path="Five_magical_amulets/android-project/libraries/licensing"       name="play-licensing.git"            revision="2024_upstream" />
 
-  <project path="Five_magical_amulets/android-project/libraries/expansion"       name="play-apk-expansion.git"        revision="2021_patch1_android_techupdates" />
+  <project path="Five_magical_amulets/android-project/libraries/expansion"       name="play-apk-expansion.git"        revision="2024_android" />
 
   <project path="Five_magical_amulets/android-project/app/jni/SDL2"              name="wmelite_libsdl.git"            revision="2021_patch1_android_techupdates" />
 
@@ -26,7 +26,7 @@
   
   <project path="Five_magical_amulets/android-project/app/jni/wmelite_rapaki"    name="wmelite_rapaki.git"            revision="2023_android_techupdates" />
   
-  <project path="Five_magical_amulets/android-project/app/src/main/"             name="amulets_android_private.git"   revision="amulets_2022_maintenance"            remote="private" />
+  <project path="Five_magical_amulets/android-project/app/src/main/"             name="amulets_android_private.git"   revision="amulets_2024"                        remote="private" />
   
   <project path="Five_magical_amulets/android-project/app/src/main/java/org"     name="wmelite_rapaki_android.git"    revision="amulets_2021_release_autumn" />
   
