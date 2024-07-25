@@ -4,7 +4,7 @@
   <remote name="private" fetch="bitbucket.org:wintermuteapps/" sync-j="1" />
   <default revision="master" remote="public" />
 
-  <project path="manifests"                                                      name="repo_manifest_amulets.git"     revision="2022_maintenance"                    remote="private" />
+  <project path="manifests"                                                      name="repo_manifest_amulets.git"     revision="2024_maintenance"                    remote="private" />
   
   <project path="Five_magical_amulets"                                           name="wmelite_libsdl_buildfiles.git" revision="amulets_2021_release_autumn" />
   
