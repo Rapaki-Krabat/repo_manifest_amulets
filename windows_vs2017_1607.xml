@@ -4,27 +4,27 @@
   <remote name="private" fetch="bitbucket.org:wintermuteapps/" sync-j="1" />
   <default revision="master" remote="public" />
 
-  <project path="dependencies/libecho"              name="wmelite_libecho.git"       revision="master" />
-
-  <project path="dependencies/libeffects-android"   name="wmelite_libeffects.git"    revision="master" />
-
-  <project path="dependencies/compiler"             name="wmelite_libcompiler.git"   revision="master" />
-
-  <project path="dependencies/FreeImage3154"        name="wmelite_libfreeimage.git"  revision="master" />
-
-  <project path="dependencies/freetype-2.6"         name="wmelite_libfreetype.git"   revision="no_tt_bytecode_interpreter" />
-
-  <project path="dependencies/SDL_merged"           name="wmelite_libsdl.git"        revision="master" />
+  <project path="manifests"                         name="repo_manifest_amulets.git" revision="2024_maintenance"            remote="private"/>
   
-  <project path="dependencies/SDL_mixer"            name="wmelite_libsdl_mixer.git"  revision="master" />
-  
-  <project path="dependencies/zlib-1.2.8"           name="wmelite_zlib.git"          revision="master" />
+  <project path="dependencies/libecho"              name="wmelite_libecho.git"       revision="2024_winrt" />
 
-  <project path="manifests"                         name="repo_manifest_amulets.git" revision="2022_maintenance"            remote="private"/>
+  <project path="dependencies/libeffects-android"   name="wmelite_libeffects.git"    revision="2024_winrt" />
+
+  <project path="dependencies/compiler"             name="wmelite_libcompiler.git"   revision="refs/tags/r2018_03_02_w" />   <!-- unused -->
+
+  <project path="dependencies/FreeImage3154"        name="wmelite_libfreeimage.git"  revision="2024_winrt" />
+
+  <project path="dependencies/freetype-2.6"         name="wmelite_libfreetype.git"   revision="2024_winrt" />
+
+  <project path="dependencies/SDL_merged"           name="wmelite_libsdl.git"        revision="2024_winrt" />
   
-  <project path="wmelite-rapaki-edition"            name="wmelite_rapaki.git"        revision="2023_winrt_techupdates" />
+  <project path="dependencies/SDL_mixer"            name="wmelite_libsdl_mixer.git"  revision="2024_winrt" />
   
-  <project path="wmelite-rapaki-edition/src/winrt"  name="wmelite_rapaki_winrt.git"  revision="devel_winrt_1607" />
+  <project path="dependencies/zlib-1.2.8"           name="wmelite_zlib.git"          revision="2024_winrt" />
+
+  <project path="wmelite-rapaki-edition"            name="wmelite_rapaki.git"        revision="2024_winrt" />
+  
+  <project path="wmelite-rapaki-edition/src/winrt"  name="wmelite_rapaki_winrt.git"  revision="refs/tags/r2018_03_02_w" />
   
   <project path="wmelite-rapaki-edition/vs2017_uwp" name="amulets_winrt_private"     revision="amulets_1607"                remote="private"  />
   
