@@ -10,7 +10,7 @@
 
   <project path="dependencies/libeffects-android"   name="wmelite_libeffects.git"    revision="2024_winrt" />
 
-  <project path="dependencies/compiler"             name="wmelite_libcompiler.git"   revision="refs/tags/r2018_03_02_w" />   <!-- unused -->
+  <project path="dependencies/compiler"             name="wmelite_libcompiler.git"   revision="refs/tags/r2018_03_02_w" />  <!-- unused -->
 
   <project path="dependencies/FreeImage3154"        name="wmelite_libfreeimage.git"  revision="2024_winrt" />
 
@@ -24,8 +24,8 @@
 
   <project path="wmelite-rapaki-edition"            name="wmelite_rapaki.git"        revision="2024_winrt" />
   
-  <project path="wmelite-rapaki-edition/src/winrt"  name="wmelite_rapaki_winrt.git"  revision="refs/tags/r2018_03_02_w" />
+  <project path="wmelite-rapaki-edition/src/winrt"  name="wmelite_rapaki_winrt.git"  revision="refs/tags/r2018_03_02_w" />  <!-- unchanged -->
   
-  <project path="wmelite-rapaki-edition/vs2017_uwp" name="amulets_winrt_private"     revision="amulets_1607"                remote="private"  />
+  <project path="wmelite-rapaki-edition/vs2017_uwp" name="amulets_winrt_private"     revision="2024_winrt"                  remote="private"  />
   
 </manifest>
