@@ -4,7 +4,7 @@
   <remote name="private" fetch="bitbucket.org:wintermuteapps/" sync-j="1" />
   <default revision="master" remote="public" />
 
-  <project path="manifests"                                name="repo_manifest_amulets.git" revision="2022_maintenance"       remote="private"/>
+  <project path="manifests"                                name="repo_manifest_amulets.git" revision="2024_maintenance"       remote="private"/>
 
   <project path="dependencies/libecho"                     name="wmelite_libecho.git"       revision="2021_release_amulets" />
 
@@ -16,7 +16,7 @@
 
   <project path="dependencies/SDL_merged"                  name="wmelite_libsdl.git"        revision="2021_release_amulets" />
   
-  <project path="dependencies/SDL_mixer"                   name="wmelite_libsdl_mixer.git"  revision="2021_release_amulets" />
+  <project path="dependencies/SDL_mixer"                   name="wmelite_libsdl_mixer.git"  revision="2024_ios" />
   
   <project path="wmelite-rapaki-edition"                   name="wmelite_rapaki.git"        revision="2023_ios_techupdates" />
   
