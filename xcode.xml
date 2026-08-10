@@ -4,7 +4,7 @@
   <remote name="private" fetch="git@github.com:Rapaki-Krabat/" sync-j="1" />
   <default revision="master" remote="public" />
 
-  <project path="game_data"                                name="krabat_game_data.git"      revision="main" />
+  <project path="game_data"                                name="amulets_game_data.git"     revision="main" />
   
   <project path="documentation"                            name="wmelite-documentation.git" revision="main" />
   
