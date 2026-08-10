@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="public"  fetch="bitbucket.org:hcdaniel/"       sync-j="1" />
-  <remote name="private" fetch="bitbucket.org:wintermuteapps/" sync-j="1" />
+  <remote name="public"  fetch="git@github.com:Rapaki-Krabat/" sync-j="1" />
+  <remote name="private" fetch="git@github.com:Rapaki-Krabat/" sync-j="1" />
   <default revision="master" remote="public" />
 
-  <project path="manifests"                                                      name="repo_manifest_amulets.git"     revision="2024_maintenance"                    remote="private" />
+  <project path="game_data"                                                      name="amulets_game_data.git"         revision="main" />
+  
+  <project path="documentation"                                                  name="wmelite-documentation.git"     revision="main" />
+  
+  <project path="manifests"                                                      name="repo_manifest_amulets.git"     revision="2026_maintenance" />
   
   <project path="Five_magical_amulets"                                           name="wmelite_libsdl_buildfiles.git" revision="amulets_2024" />
   
